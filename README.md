@@ -29,6 +29,11 @@
 Ответвление ветки **externals**, содержит набор библиотек для проекта
 [Alicorn](https://github.com/Unicornum/Alicorn).
 
+### Ветка externals.fpforge
+
+Ответвление ветки **externals**, содержит набор библиотек для утилиты
+[FacetPolishForge](https://github.com/Unicornum/FacetPolishForge)
+
 ### Автоматическая сборка библиотек при сборке проектов решения
 
 - Создать от ветки **externals** ответвление **externals.xxx** сборок для
