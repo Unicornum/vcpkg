@@ -1,6 +1,14 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
   "dependencies": [
-    "freeglut"
-  ]
+    {
+      "name": "assimp",
+      "platform": "windows"
+    },
+    {
+      "name": "openfbx",
+      "platform": "windows"
+    }
+  ],
+  "builtin-baseline": "bf8c3105149b710563c4aaadd33716386ca6213d"
 }
