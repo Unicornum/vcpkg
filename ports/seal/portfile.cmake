@@ -6,9 +6,10 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO microsoft/SEAL
     REF "v${VERSION}"
-    SHA512 fc4f7d02de22527492ebc8aa16a91447b0edaba4ce1f242dbdfc3fdda67dc9fe4403b04d59bb30346c1411aa75b552ec34db26b291cbf3fbc764b936d0abe226
+    SHA512 3a4e239d336d6804b389496f12a00093f4aa5579b48dbb3ed0ef8d7b638245d0ef7d0a89dae435833cabf90e04619aa1b40413b0ca8d96cec343232e6c4e4b0b
     HEAD_REF main
     PATCHES
+        remove-pkgconfig-cxx17.patch # https://github.com/microsoft/SEAL/pull/769
         shared-zstd.patch
 )
 

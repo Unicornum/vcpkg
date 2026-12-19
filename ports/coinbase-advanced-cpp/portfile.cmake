@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO SlickQuant/coinbase-advanced-cpp
     REF "v${VERSION}"
-    SHA512 9c0c829a26a246c3fc9c88fd881d09dff2d217351cab99c8e32d3d2a4f056d07d195c7b420b145af1e2c83ace0dab55bc4d2f64753870b182b79b2346413b6d9
+    SHA512 693f5871263e0e825f5f535c69ba38b3d68c2f57b2e4d8c6ad4c3e708b324bb414ac65eb2ede9bda87a8f7db366eedc398e577d7b2edb487838f5a746d7cfc4d
     HEAD_REF main
     PATCHES
         disable-config-fetchcontent-fallback.patch # also https://github.com/SlickQuant/coinbase-advanced-cpp/pull/1

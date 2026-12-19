@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO yhirose/cpp-httplib
     REF "v${VERSION}"
-    SHA512 ba2ff1828249834b351d02757d28ed724ca22ab780d0be733ba10e48e293de62a19bbca8a34bcf2195e0fc193c782a9c3ace9f51dbf595e4f27e61f17ae7da7a
+    SHA512 b537c0374a2e4d73309d580b1d756a91be68e2fbfdd381714d568662b0bf37f81b0f4231de9fc0f5b52256f870875c0d565217ead227eb931716a7678b499e1e
     HEAD_REF master
     PATCHES
         fix-find-brotli.patch

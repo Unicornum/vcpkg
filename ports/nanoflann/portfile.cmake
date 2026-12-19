@@ -2,7 +2,7 @@ vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO jlblancoc/nanoflann
     REF "${VERSION}"
-    SHA512 7131a5fede0bae2b420824d188f025c4dfb071832a08cd468a63ad483ae5814f317454ce48c639dd4bef45862aca434d57f73574fb50b9dd568eb4db54bcc241
+    SHA512 2f9ad8b5e9d9e1c60887ccfc7b733d266e9a53972b6d2a1418bfc3e8b0c0af274faadb07b9363c2c5ea160fe17ec54fae1052374fc89132db48b5d6e2d51ff91
     HEAD_REF master
 )
 
